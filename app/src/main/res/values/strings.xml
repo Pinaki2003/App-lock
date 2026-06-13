@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AppLock</string>
+    <string name="accessibility_label">AppLock detection service</string>
+    <string name="accessibility_desc">Detects which app is in the foreground so AppLock can show the lock screen over locked apps. Used only on-device. No data leaves your phone.</string>
+    <string name="fgs_channel">AppLock running</string>
+</resources>

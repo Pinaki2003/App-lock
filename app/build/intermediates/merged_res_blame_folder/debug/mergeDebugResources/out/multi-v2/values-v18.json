@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.personal.applock.app-mergeDebugResources-57:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\pinak\\.gradle\\caches\\9.3.0\\transforms\\31c03c5a4fcb3e1ceb79079519ebba83\\workspace\\transformed\\appcompat-1.2.0\\res\\values-v18\\values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

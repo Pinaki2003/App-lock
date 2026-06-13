@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_desc">Detects which app is in the foreground so AppLock can show the lock screen over locked apps. Used only on-device. No data leaves your phone.</string>
+    <string name="accessibility_label">AppLock detection service</string>
+    <string name="app_name">AppLock</string>
+    <string name="fgs_channel">AppLock running</string>
+    <style name="Theme.AppLock" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.AppLock.Lock" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>

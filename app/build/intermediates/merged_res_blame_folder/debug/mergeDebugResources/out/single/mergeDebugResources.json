@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.personal.applock.app-debug-59:/xml_backup_rules.xml.flat",
+        "source": "com.personal.applock.app-main-61:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.personal.applock.app-debug-59:/xml_accessibility_service_config.xml.flat",
+        "source": "com.personal.applock.app-main-61:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.personal.applock.app-debug-59:/drawable_ic_launcher_bg.xml.flat",
+        "source": "com.personal.applock.app-main-61:/drawable/ic_launcher_bg.xml"
+    },
+    {
+        "merged": "com.personal.applock.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.personal.applock.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.personal.applock.app-debug-59:/drawable_ic_launcher_fg.xml.flat",
+        "source": "com.personal.applock.app-main-61:/drawable/ic_launcher_fg.xml"
+    }
+]
